@@ -1,0 +1,17 @@
+# Vidéos et résultats
+*.mp4
+*.avi
+*.mov
+
+# Modèles (se retéléchargent automatiquement)
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets et divers
+.env
+.vscode/
